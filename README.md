@@ -53,10 +53,3 @@ pip install -r requirements.txt
 ```bash
 streamlit run streamlit_app.py
 ```
-
-**Próximos passos sugeridos**
-- Gerar versão PDF do relatório (via `pandoc` ou export do Markdown).
-- Rodar o experimento com amostra maior (mais dados) para confirmar estabilidade dos rankings.
-- Melhorias no Streamlit: interface de confiança (threshold), histórico de previsões e botão para limpar canvas.
-
-Se quiser, eu converto este Markdown para PDF e adiciono figuras/tabelas extraídas do notebook (`ranking`, `matriz de confusão`, `curva ROC`).
